@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- whole screen  -->
+  <div class="container">
+    <!-- // heading done  -->
+<h1>Password Generator </h1>
+
+<!-- // pass display and copy option  -->
+<div class="password-display">
+    <input readonly placeholder="Password" class="display" data-passwordDisplay>
+<button data-copy>
+    <span data-copyMsg></span>
+    <img src="https://imgs.search.brave.com/9o9TVHrzADR_Lg5iIey2Y4fHAegGhEkd9bq6y-h7JJg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA4LzM1LzYyLzk1/LzM2MF9GXzgzNTYy/OTU2MV9YOHZlS2tr/VlJhZU1lOGltV09u/S2dpUjlka0RQOUw3/US5qcGc" alt="" width="23" height="23">
+</button>
+</div>
+
+<div class="input-container">
+    <!-- the length container -->
+<div class="length-container">
+<p>Password length</p>
+<p data-length>0</p>
+</div>
+<!-- slider  -->
+
+<input type="range"  min="1" max="20" class="slider" step="1" data-lengthslider >
+
+<!-- checkboxes -->
+<div>
+<input type="checkbox" id="uppercase">
+<label for="uppercase"> Includes uppercase</label>
+</div>
+<div>
+    <input type="checkbox" id="lowercase">
+<label for="lowercase"> Includes lowercase</label>
+</div>
+<div>
+    <input type="checkbox" id="numbers">
+<label for="numbers"> Includes numbers</label>
+</div>
+<div>
+    <input type="checkbox" id="symbols">
+<label for="symbols"> Includes symbols</label>
+</div>
+<!-- strength section  -->
+<div class="strength-sontainer">
+    <p>Strength</p>
+    <div data-indicator> </div>
+
+</div>
+<!-- generate password button  -->
+ <button class="generate-button">Generate password </button>
+
+</div>
+
+
+
+  </div>  
+
+
+<script src="index.js"></script>
+</body>
+</html>
